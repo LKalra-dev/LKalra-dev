@@ -1,8 +1,8 @@
 ***Another Learner in the Neighbourhood**
 (Hi it's Luckshay.)
-🎓 B.Tech CSE @ UIET Panjab University, Chandigarh
-💻 Learning: DSA (C/C++), Web Development  
-🧱 Building WITH CONSISTENCY
+- 🎓 B.Tech CSE @ UIET Panjab University, Chandigarh
+- 💻 Learning: DSA (C/C++), Web Development  
+- 🧱 Building WITH CONSISTENCY
 
 # 🛠 Skills (currently building)
 - C / C++
