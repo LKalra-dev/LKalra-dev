@@ -1,16 +1,14 @@
-## Hi there 👋
+***Another Learner in the Neighbourhood**
+(Hi it's Luckshay.)
+🎓 B.Tech CSE @ UIET Panjab University, Chandigarh
+💻 Learning: DSA (C/C++), Web Development  
+🧱 Building WITH CONSISTENCY
 
-<!--
-**LKalra-dev/LKalra-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🛠 Skills (currently building)
+- C / C++
+- Learning Git & GitHub
+- Problem Solving
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🤝 Connect with me
+- LinkedIn : www.linkedin.com/in/luckshay-kalra-45272a382
+- GitHub : https://github.com/LKalra-dev
