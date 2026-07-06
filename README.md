@@ -8,6 +8,7 @@
 - C / C++
 - Learning Git & GitHub
 - Problem Solving
+- HTML + CSS
 
 # 🤝 Connect with me
 - LinkedIn : www.linkedin.com/in/luckshay-kalra-45272a382
